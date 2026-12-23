@@ -1,0 +1,13 @@
+# Core data & basic ML
+pandas
+numpy
+scikit-learn
+
+# Chemistry (reads SMILES, computes descriptors & scaffolds)
+rdkit
+
+# Fast gradient-boosted tree baseline
+xgboost
+
+# Deep learning
+torch

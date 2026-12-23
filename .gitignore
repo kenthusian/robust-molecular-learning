@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Large local datasets (keep folder structure via .gitkeep)
+data/raw/*.csv
+data/raw/*.tsv
+data/raw/*.sdf
+data/processed/*.csv
+data/processed/*.parquet
+
+# Model checkpoints & outputs
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
