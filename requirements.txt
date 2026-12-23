@@ -3,6 +3,9 @@ pandas
 numpy
 scikit-learn
 
+# Data fetching (ChEMBL API client)
+chembl-webresource-client
+
 # Chemistry (reads SMILES, computes descriptors & scaffolds)
 rdkit
 
@@ -11,3 +14,8 @@ xgboost
 
 # Deep learning
 torch
+
+# Visualization & EDA
+matplotlib
+seaborn
+
